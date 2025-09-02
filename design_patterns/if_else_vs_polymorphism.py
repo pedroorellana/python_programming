@@ -1,6 +1,17 @@
+"""
+Abstract class & polymorphism permit to extend the functionality for new cases without having
+ to modify the existing code or maintain a complex if else logic.
+
+ in line with S.O.L.I.D principles.
+
+ - Open/Closed Principle: The code is open for extension but closed for modification. New character classes can be added without changing the existing code.
+
+"""
+
+
 from abc import ABC, abstractmethod
 
-
+# Else if approach
 def print_character_info(character: str):
     if character == "tulio trivino":
         print("Soy el mejor")
@@ -14,7 +25,8 @@ def print_character_info(character: str):
 
 print_character_info("tulio trivino")
 
-# abstract class
+##########################
+# abstract class Approach
 class character(ABC):
     @abstractmethod
     def print_info(self):
